@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survive the Night Shift - Caffeinated Scrubs</title>
+    <!-- استدعاء خطوط جوجل لتصميم عصري وقوي -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* إعدادات الألوان الأساسية الخاصة بالنيتش */
+        :root {
+            --medical-blue: #008080;
+            --coffee-brown: #6F4E37;
+            --accent-orange: #FF7F50;
+            --bg-color: #f4f7f6;
+            --text-dark: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* تصميم الهيدر (شريط التنقل) */
+        header {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--medical-blue);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* القسم الرئيسي (صورة التيشيرت وزر الشراء) */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2rem;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* مكان صورة الـ Mockup */
+        .mockup-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            margin-bottom: 30px;
+        }
+
+        /* زر الشراء الضخم والواضح */
+        .btn-buy {
+            display: inline-block;
+            background-color: var(--accent-orange);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            text-transform: uppercase;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 15px rgba(255, 127, 80, 0.4);
+        }
+
+        .btn-buy:hover {
+            background-color: #ff632e;
+            transform: scale(1.05);
+        }
+
+        /* قسم التقاط الإيميلات (Lead Magnet) */
+        .newsletter {
+            background-color: var(--medical-blue);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .newsletter h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .newsletter p {
+            margin-bottom: 25px;
+            font-size: 1rem;
+        }
+
+        .newsletter form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            margin: 0 auto;
+            gap: 15px;
+        }
+
+        .newsletter input[type="email"] {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .newsletter button {
+            padding: 15px;
+            background-color: var(--coffee-brown);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-family: 'Montserrat', sans-serif;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .newsletter button:hover {
+            background-color: #533a28;
+        }
+
+        /* تذييل الصفحة */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        /* تحسينات الشاشات الكبيرة */
+        @media (min-width: 768px) {
+            .hero {
+                flex-direction: row;
+                text-align: left;
+                justify-content: space-between;
+                gap: 40px;
+            }
+            .hero-text {
+                flex: 1;
+            }
+            .mockup-container {
+                flex: 1;
+            }
+            .newsletter form {
+                flex-direction: row;
+                max-width: 600px;
+            }
+            .newsletter input[type="email"] {
+                flex: 1;
+            }
+            .newsletter button {
+                width: auto;
+                padding: 15px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Caffeinated Scrubs</h2>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Powered By Iced Coffee & Inappropriate Humor</h1>
+            <p>The ultimate survival tee for your 12-hour night shift. Ultra-soft, breathable, and designed specifically for exhausted healthcare heroes.</p>
+            
+            <!-- ضع رابط Teepublic الخاص بالتصميم هنا -->
+            <a href="https://www.teepublic.com/YOUR-SHIRT-LINK" class="btn-buy" target="_blank">Shop Now on Teepublic</a>
+        </div>
+
+        <div class="mockup-container">
+            <!-- ضع رابط صورة الـ Mockup الخاصة بك هنا -->
+            <img src="https://via.placeholder.com/600x600.png?text=Put+Your+Mockup+Image+Here" alt="Funny Nurse Coffee T-Shirt Mockup">
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <h3>Join the Night Shift Crew!</h3>
+        <p>Drop your email below to get a <strong>FREE Night Shift Survival Guide PDF</strong> and exclusive discounts on our newest drops.</p>
+        
+        <!-- اربط هذا الـ Form بمنصة إيميلات مجانية مثل Mailchimp أو ConvertKit -->
+        <form action="#" method="POST">
+            <input type="email" placeholder="Enter your best email..." required>
+            <button type="submit">Get My Free Guide</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Caffeinated Scrubs. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
